@@ -3,4 +3,6 @@ name = "fraud-detection"
 version = "0.1.0"
 description = "End-to-end fraud detection ML pipeline"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "kaggle",
+]
