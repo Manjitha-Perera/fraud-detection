@@ -2,7 +2,7 @@
 
 End-to-end machine learning project building a fraud detection system from raw data through model deployment and monitoring.
 
-**Status:** Work in progress — building out one phase at a time.
+**Status:** Work in progress: building out one phase at a time.
 
 ## What this project is
 
@@ -41,7 +41,7 @@ fraud-detection/
 ## Roadmap
 
 - [x] Project scaffolding (Python venv, Git, GitHub)
-- [ ] Data ingestion into Postgres and Snowflake
+- [x] Data ingestion into Postgres and Snowflake
 - [ ] SQL exploration and dbt transformations
 - [ ] Baseline model (logistic regression)
 - [ ] Tree-based models (XGBoost, LightGBM) with experiment tracking
