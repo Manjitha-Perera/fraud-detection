@@ -13,7 +13,7 @@ The goal is to demonstrate end-to-end engineering skill across the modern data s
 ## Tech stack
 
 - **Language:** Python 3.12
-- **Data warehouse:** Snowflake (cloud), PostgreSQL (local development)
+- **Data warehouse:** Snowflake (cloud)
 - **Transformation:** dbt
 - **Modelling:** scikit-learn, XGBoost, LightGBM, PyTorch
 - **Tracking:** MLflow
@@ -41,7 +41,7 @@ fraud-detection/
 ## Roadmap
 
 - [x] Project scaffolding (Python venv, Git, GitHub)
-- [x] Data ingestion into Postgres and Snowflake
+- [x] Data ingestion into Snowflake
 - [ ] SQL exploration and dbt transformations
 - [ ] Baseline model (logistic regression)
 - [ ] Tree-based models (XGBoost, LightGBM) with experiment tracking
