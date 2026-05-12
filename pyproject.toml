@@ -6,5 +6,6 @@ requires-python = ">=3.12"
 dependencies = [
     "kaggle",
     "pandas",
-    "python-dotenv"
+    "python-dotenv",
+    "snowflake-connector-python[pandas]"
 ]
