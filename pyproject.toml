@@ -7,5 +7,9 @@ dependencies = [
     "kaggle",
     "pandas",
     "python-dotenv",
-    "snowflake-connector-python[pandas]"
+    "snowflake-connector-python[pandas]",
+    "jupyter",
+    "ipykernel",
+    "matplotlib",
+    "seaborn",
 ]
